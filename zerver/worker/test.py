@@ -10,6 +10,8 @@ from typing_extensions import override
 
 from zerver.worker.base import LoopQueueProcessingWorker, QueueProcessingWorker, assign_queue
 
+import utils.transport
+import utils.session
 logger = logging.getLogger(__name__)
 
 
